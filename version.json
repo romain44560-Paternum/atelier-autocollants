@@ -1,8 +1,8 @@
 {
- "version": 42,
+ "version": 43,
  "fichier": "atelier-autocollants.html",
- "sha256": "3cb11fb14866eeb5e26eee593da33abf213096fe078466cdeb2a2af16762d0e5",
- "notes": "L'adresse des mises à jour est maintenant intégrée",
- "apk": 4,
+ "sha256": "932a841693cb1bbfd19abeec37b71cc9c7d74f41f3169e35bf805790fe7cebf3",
+ "notes": "Image imprimée et découpe bien alignées avec l'effet miroir, polices disponibles sans internet",
+ "apk": 5,
  "apkFichier": "atelier-autocollants.apk"
 }
