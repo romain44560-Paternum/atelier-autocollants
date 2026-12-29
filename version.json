@@ -1,8 +1,8 @@
 {
- "version": 44,
+ "version": 45,
  "fichier": "atelier-autocollants.html",
- "sha256": "8dcda12112d01cbd450c6e55e94a17f275d1c7893a86118b4ff657139f7a8208",
- "notes": "Mes projets : le nom proposé est accepté directement, et les copies de secours sont repliées",
+ "sha256": "2c57bbdc5542dbf7ae8f1f76ab3686ee3ab2369648c15039c2a490afeaeb7a91",
+ "notes": "Tuto refait avec un onglet Boutons, polices montrées dans leur vrai style, et 13 nouvelles polices",
  "apk": 5,
  "apkFichier": "atelier-autocollants.apk"
 }
